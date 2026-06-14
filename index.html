@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/2493fc77de.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <h1>🔐Forge Your Passwords</h1>
+    <h2>Generate.Secure.Protect.</h2>
+
+    <section id="char_options">
+        <h3>Character Options</h3>
+        <div id="options">
+            <div id="option">
+                <span>UPPERCASE (A-Z)</span>  <i id="toggle_1" class="fa-solid fa-toggle-on"></i>
+            </div>
+            <hr>
+            <div id="option">
+                <span>lowercase (a-z)</span>  <i id="toggle_2" class="fa-solid fa-toggle-on"></i>
+            </div>
+            <hr>
+            <div id="option">
+                <span>Numbers (0-9)</span>    <i id="toggle_3" class="fa-solid fa-toggle-on"></i>
+            </div>
+            <hr>
+            <div id="option">
+                <span>Symbols (!@$&)</span>   <i id="toggle_4" class="fa-solid fa-toggle-on"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="warning" class="zero_active">
+        <p>⚠️ Please select at least one character type (Uppercase, Lowercase, Numbers, or Symbols)!</p>
+    </section>
+
+    <section id="length_slider">
+        <h3>Length Slider</h3>
+        <div id="slider_1">
+            <label for="slider">Password Length</label>
+            <span id="length">8</span>
+        </div>
+        <div id="slider_2">
+            <input id="slider" type="range" min="4" max="20" value="8" step="1">
+        </div>
+    </section>
+
+    <section id="result">
+        <h3><strong>Generated Password</strong></h3>
+        <div class="result">
+            <p id="pass">password</p>
+            <div id="copy">
+                <i class="fa-solid fa-copy"></i>
+            </div>
+        </div>
+        <div class="strength">
+            <p>Strength : <span id="strength">Weak</span></p>
+            <div id="boxes">
+                <div id="s_box_1"></div>
+                <div id="s_box_2"></div>
+                <div id="s_box_3"></div>
+                <div id="s_box_4"></div>
+            </div>
+        </div>
+        <div id="button">
+            <button id="generate" type="button">Generate</button>
+        </div>
+    </section>
+
+    <section id="warning" class="no_password">
+        <p>⚠️ There is no password to copy! Please generate a password first.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html> 
